@@ -1,0 +1,23 @@
+{
+  "repo": "voicemod-pro-for-windows",
+  "product": "Voicemod",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "voicemod",
+    "voicemod-pro",
+    "voice-changer",
+    "soundboard",
+    "streaming-tools",
+    "discord-voice",
+    "windows-desktop"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Voicemod Pro Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
